@@ -1,0 +1,26 @@
+# ===== Virtual Environment =====
+ragenv/
+.venv/
+env/
+.env/
+
+# ===== Python cache =====
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Vector databases (Chroma) =====
+chroma_db/
+chroma_dbs/
+chromadb/
+*.sqlite3
+index/
+
+# ===== Models =====
+models/
+*.gguf
